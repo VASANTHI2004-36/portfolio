@@ -98,7 +98,7 @@ export const RESUME_DATA = {
       'Computer Science graduate (2026, IoT Specialization) skilled in Python, JavaScript, React.js, FastAPI, SQL, and AWS. Completed 2 software engineering internships and built full-stack cloud, computer vision, and citation-grounded RAG applications with REST APIs, MongoDB Atlas, and JWT authentication.',
     graduationYear: '2026',
     specialization: 'IoT Specialization',
-    resumePdfPath: '/Vasanthi_Arava_Resume_Updated.pdf',
+    resumePdfPath: `${import.meta.env.BASE_URL}Vasanthi_Arava_Resume_Updated.pdf`,
     availability: 'Open to Software Engineering, Full-Stack & AI/ML Roles',
   } satisfies ProfileData,
 
